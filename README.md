@@ -1,2 +1,2 @@
 # Optimizing-Hospital-Readmission-Prediction-Through-Integrated-Operations-Analytics
-analysis of hospital data to solve different challenges of hospital such as knowing how long it takes a patient, which age categories of patient stay longer, the gender, the king of sickness e.t.c
+analysis of hospital data to solve different challenges of hospital such as knowing how long it takes a patient, which age categories of patient stays longer, the gender, the kind of sickness e.t.c this contains 2 data set use to derive meaningful insights the one of NHS and another of kaggle. done seperately in differnt folder uploaded here.
